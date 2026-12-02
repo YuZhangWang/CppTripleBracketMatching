@@ -30,7 +30,7 @@
 | 原始目录 | `C&C++/45TripleBracketMatching` |
 | 早期聚合仓库 | [`C-CPP-Demo`](https://github.com/YuZhangWang/C-CPP-Demo) |
 | 独立仓库 | [`CppTripleBracketMatching`](https://github.com/YuZhangWang/CppTripleBracketMatching) |
-| 配套博客 | [Triple Bracket Matching](https://yuzhang.wang/project-cpp-triple-bracket-matching/) |
+| 配套博客 | [Triple Bracket Matching](https://yuzhang.wang/253-cpp-triple-bracket-matching/) |
 
 ## 目录结构
 
@@ -137,7 +137,7 @@ public:
 
 ## 相关文章
 
-- 博客文章：[Triple Bracket Matching](https://yuzhang.wang/project-cpp-triple-bracket-matching/)
+- 博客文章：[Triple Bracket Matching](https://yuzhang.wang/253-cpp-triple-bracket-matching/)
 - GitHub 仓库：[CppTripleBracketMatching](https://github.com/YuZhangWang/CppTripleBracketMatching)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
